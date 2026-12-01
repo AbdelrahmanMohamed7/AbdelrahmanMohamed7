@@ -91,7 +91,7 @@
         <li>ASP.NET Core RESTful Web API (.NET) containerized with Docker on Microsoft Azure</li>
         <li>Entity Framework Core + Microsoft SQL Server with transient-fault retry policies</li>
         <li>In-memory caching, IP rate limiting, and atomic duplicate-action prevention</li>
-        <li>Responsive RTL/LTR React.js + Vite frontend deployed on Vercel</li>
+        <li>Responsive RTL/LTR React.js + Vite frontend with lazy-loaded routes</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C#" />
@@ -141,7 +141,7 @@
 <h4 align="center">Backend, Database &amp; Cloud</h4>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,azure,docker,vercel,firebase&amp;theme=dark" alt="C#, .NET, Microsoft Azure, Docker, Vercel, Firebase" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,azure,docker,firebase&amp;theme=dark" alt="C#, .NET, Microsoft Azure, Docker, Firebase" />
   </a>
 </p>
 <p align="center">
