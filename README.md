@@ -134,47 +134,6 @@
   </tr>
 </table>
 
-<br />
-
-<table>
-  <tr>
-    <td width="42%" align="center" valign="middle">
-      <a href="https://github.com/AbdelrahmanMohamed7/global-university-ranking-engine">
-        <img src="assets/projects/university-ranking.png" width="400" alt="University search and performance benchmark results" />
-      </a>
-    </td>
-    <td width="58%" valign="middle">
-      <h2>🎓 Global University Ranking Engine</h2>
-      <p>A C++ analytics and recommendation system built around large-scale university ranking datasets.</p>
-      <ul>
-        <li>Custom sorting and searching algorithm implementations</li>
-        <li>Search, filtering, recommendation, and user/admin workflows</li>
-        <li>File-based persistence and structured benchmark comparison</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
-        <img src="https://img.shields.io/badge/Data_Structures-7C3AED?style=flat-square" alt="Data Structures" />
-        <img src="https://img.shields.io/badge/Algorithms-DB2777?style=flat-square" alt="Algorithms" />
-        <img src="https://img.shields.io/badge/Benchmarking-0F766E?style=flat-square" alt="Benchmarking" />
-      </p>
-      <p><a href="https://portfolio-three-weld-1nl59zz6ir.vercel.app/projects/global-university"><strong>Case study</strong></a> · <a href="https://github.com/AbdelrahmanMohamed7/global-university-ranking-engine"><strong>Source code →</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <h3>🎮 Procedural 2D Console Physics Engine</h3>
-      <p>A C-based real-time console physics simulation featuring a configurable game loop, collision mechanics, procedural motion behavior, and ASCII playfield rendering.</p>
-      <p><strong>C · 2D Physics Simulation · Real-Time Game Loop · Console Rendering</strong></p>
-      <p><a href="https://portfolio-three-weld-1nl59zz6ir.vercel.app/projects/procedural-physics"><strong>Case study</strong></a> · <a href="https://github.com/AbdelrahmanMohamed7/procedural-2D-physics-engine"><strong>Source code →</strong></a></p>
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## Technical Stack
