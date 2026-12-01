@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://portfolio-three-weld-1nl59zz6ir.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-14B8A6?style=for-the-badge&amp;logo=vercel&amp;logoColor=0F172A" alt="Portfolio" /></a>
+  <a href="https://zkrastudio.com"><img src="https://img.shields.io/badge/ZKRA_STUDIO_LIVE-3E2801?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="ZKRA Studio Live" /></a>
   <a href="https://nusukcodes.site"><img src="https://img.shields.io/badge/NUSUK_LIVE-0EA5E9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Nusuk Community Live" /></a>
   <a href="assets/Abdelrahman_Mohamed_CV_Professional.pdf"><img src="https://img.shields.io/badge/R%C3%89SUM%C3%89-0F766E?style=for-the-badge&amp;logo=readme&amp;logoColor=white" alt="Résumé" /></a>
   <a href="https://www.linkedin.com/in/abdelrahman-mohamed-85a61522a/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
@@ -45,6 +46,36 @@
 ---
 
 ## Featured Work
+
+<table>
+  <tr>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://zkrastudio.com">
+        <img src="assets/projects/zkra-studio.png" width="420" alt="ZKRA Studio live e-commerce storefront and custom furniture builder" />
+      </a>
+    </td>
+    <td width="56%" valign="middle">
+      <h2>🪵 ZKRA Studio (Live Production)</h2>
+      <p>A live bilingual (Arabic/English) full-stack e-commerce storefront and bespoke custom-furniture builder for handcrafted homeware and furniture.</p>
+      <ul>
+        <li>Containerized .NET 10 RESTful Web API on Azure Container Apps + Azure SQL</li>
+        <li>Server-side checkout pricing &amp; atomic transactional stock deduction</li>
+        <li>Parametric 5-step custom furniture builder (ZKRA Lab) &amp; verified-buyer reviews</li>
+        <li>JWT role-based auth, IP rate limiting, Brevo emails, and admin dashboard</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="C#" />
+        <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="ASP.NET Core" />
+        <img src="https://img.shields.io/badge/Azure_SQL-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" alt="Azure SQL" />
+        <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&amp;logo=microsoftazure&amp;logoColor=white" alt="Microsoft Azure" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+      </p>
+      <p><a href="https://zkrastudio.com"><strong>Live website →</strong></a> · <a href="https://portfolio-three-weld-1nl59zz6ir.vercel.app/projects/zkra-studio"><strong>Case study</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+<br />
 
 <table>
   <tr>
